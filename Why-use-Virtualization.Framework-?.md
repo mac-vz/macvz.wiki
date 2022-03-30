@@ -1,4 +1,4 @@
-# Virtualization.Framework
+# macOS virtualization framework
 
 The Virtualization framework provides high-level APIs for creating and managing virtual machines (VM) on Apple silicon and Intel-based Mac computers. The framework supports the Virtual I/O Device (VIRTIO) specification, which defines standard interfaces for many device types, including network, socket, serial port, storage, entropy, and memory-balloon devices.
 
@@ -10,7 +10,7 @@ QEMU is a free and open-source emulator. It emulates the machine's processor thr
 
 If your host's (your computer) architecture matches the guest's (QEMU) architecture and is running Mac OS 10.10 or higher, then you could speed up execution to near native speed using this option: -accel hvf (This will make use of Hypervisor low level API for native speed) 
 
-# Virtualization.Framework vs QEMU
+# Comparison
 
 The major advantage in using Virtualization.Framework is the support for Virtio devices. QEMU support Virtio devices for other OS but not for macOS.
 
